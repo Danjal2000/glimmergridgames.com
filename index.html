@@ -454,11 +454,6 @@
         }
         .nav-links a:hover { color: #fff; }
 
-        @media (max-width: 600px) {
-            .nav-links { gap: 12px; }
-            .nav-links a { font-size: 0.8rem; }
-        }
-
         /* ── Scroll progress bar ── */
         .scroll-progress {
             position: fixed;
@@ -559,6 +554,12 @@
         .mini-cell.c4 { background: #fbbf24; }
         .mini-cell.c5 { background: #c084fc; }
         .mini-cell.c6 { background: #fb923c; }
+        @media (max-width: 600px) {
+            nav { position: relative; flex-direction: column; align-items: flex-start; gap: 4px; padding: 10px 16px; }
+            .nav-brand { min-height: 44px; }
+            .nav-links { flex-wrap: wrap; column-gap: 16px; row-gap: 0; width: 100%; }
+            .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
+        }
     </style>
 </head>
 <body>
