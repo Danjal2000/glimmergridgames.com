@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Block Star Journey - Puzzle Game | Glimmer Grid Games</title>
-    <meta name="description" content="Block Star Journey is a colorful 8×8 block puzzle game with 100 handcrafted levels, 14 unique mechanics, endless mode, and a Mars colony to rebuild. Free on Google Play.">
+    <meta name="description" content="Block Star Journey is a colorful 8×8 block puzzle game with 100 handcrafted levels, 14 unique mechanics, and endless mode. Free on Google Play.">
     <meta name="theme-color" content="#4a1d96">
     <link rel="canonical" href="https://glimmergridgames.com/">
     <meta property="og:title" content="Block Star Journey - Puzzle Game">
-    <meta property="og:description" content="100 levels, 14 unique mechanics, endless mode, daily rewards, and a Mars colony to rebuild. Free on Google Play.">
+    <meta property="og:description" content="100 levels, 14 unique mechanics, endless mode, and daily rewards. Free on Google Play.">
     <meta property="og:image" content="https://glimmergridgames.com/images/feature_graphic.png">
     <meta property="og:url" content="https://glimmergridgames.com/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Block Star Journey - Puzzle Game">
-    <meta name="twitter:description" content="100 levels, 14 unique mechanics, endless mode, daily rewards, and a Mars colony to rebuild. Free on Google Play.">
+    <meta name="twitter:description" content="100 levels, 14 unique mechanics, endless mode, and daily rewards. Free on Google Play.">
     <meta name="twitter:image" content="https://glimmergridgames.com/images/feature_graphic.png">
     <link rel="icon" type="image/png" href="images/glimmergrid_logo.png">
     <script type="application/ld+json">
@@ -236,13 +236,7 @@
             border: 0;
         }
 
-        /* ── Screenshots ── */
-        .screenshots {
-            background: linear-gradient(180deg, #0f0020 0%, #1a0533 100%);
-            padding: 80px 20px;
-            text-align: center;
-        }
-
+        /* Shared section headings */
         .section-title {
             font-family: 'Fredoka One', cursive;
             font-size: clamp(1.5rem, 4vw, 2.5rem);
@@ -254,65 +248,6 @@
             color: rgba(255,255,255,0.6);
             font-size: 1.05rem;
             margin-bottom: 40px;
-        }
-
-        .screenshot-scroll {
-            display: flex;
-            gap: 20px;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            padding: 20px 40px;
-            -webkit-overflow-scrolling: touch;
-        }
-        .screenshot-scroll::-webkit-scrollbar { height: 6px; }
-        .screenshot-scroll::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 3px; }
-        .screenshot-scroll::-webkit-scrollbar-thumb { background: #667eea; border-radius: 3px; }
-
-        .screenshot-scroll img {
-            height: 480px;
-            border-radius: 16px;
-            scroll-snap-align: center;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
-            flex-shrink: 0;
-            transition: transform 0.3s;
-        }
-        .screenshot-scroll img:hover { transform: scale(1.03); }
-
-        .phone-frame {
-            position: relative;
-            flex-shrink: 0;
-            scroll-snap-align: center;
-            padding: 12px 10px;
-            background: linear-gradient(145deg, #1f1040, #0a0218);
-            border-radius: 36px;
-            border: 2px solid rgba(255,255,255,0.08);
-            box-shadow: 0 18px 50px rgba(0,0,0,0.6), inset 0 0 0 1px rgba(255,255,255,0.04);
-            transition: transform 0.35s ease, box-shadow 0.35s ease;
-        }
-        .phone-frame::before {
-            content: "";
-            position: absolute;
-            top: 14px; left: 50%;
-            transform: translateX(-50%);
-            width: 70px; height: 16px;
-            background: #000;
-            border-radius: 0 0 12px 12px;
-            z-index: 2;
-        }
-        .phone-frame img {
-            display: block;
-            width: 240px;
-            height: 482px;
-            object-fit: cover;
-            border-radius: 26px;
-            box-shadow: none;
-        }
-        .phone-frame:hover {
-            transform: translateY(-6px) scale(1.02);
-            box-shadow: 0 25px 60px rgba(102,126,234,0.35), inset 0 0 0 1px rgba(255,255,255,0.08);
-        }
-        @media (max-width: 600px) {
-            .phone-frame img { width: 200px; height: 402px; }
         }
 
         /* ── Features ── */
@@ -359,55 +294,6 @@
             color: rgba(255,255,255,0.65);
             font-size: 0.95rem;
             line-height: 1.6;
-        }
-
-        /* ── Worlds ── */
-        .worlds {
-            background: linear-gradient(180deg, #2d1054 0%, #4a1d96 100%);
-            padding: 80px 20px;
-            text-align: center;
-        }
-
-        .worlds-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
-            max-width: 960px;
-            margin: 0 auto;
-        }
-
-        .world-card {
-            background: rgba(0,0,0,0.25);
-            border: 1px solid rgba(255,255,255,0.15);
-            border-radius: 20px;
-            padding: 36px 24px;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-        .world-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.3);
-        }
-
-        .world-number {
-            font-family: 'Fredoka One', cursive;
-            font-size: 3rem;
-            background: linear-gradient(135deg, #667eea, #f093fb);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .world-card h3 {
-            font-family: 'Fredoka One', cursive;
-            color: #fff;
-            font-size: 1.3rem;
-            margin: 8px 0;
-        }
-
-        .world-card p {
-            color: rgba(255,255,255,0.6);
-            font-size: 0.95rem;
-            line-height: 1.5;
         }
 
         /* ── Studio ── */
@@ -687,9 +573,7 @@
         </a>
         <div class="nav-links">
             <a href="#trailer">Trailer</a>
-            <a href="#screenshots">Screenshots</a>
             <a href="#features">Features</a>
-            <a href="#mars">Mars Colony</a>
             <a href="#studio">Studio</a>
             <a href="privacy.html">Privacy</a>
             <a href="terms.html">Terms</a>
@@ -709,12 +593,11 @@
             <img src="images/logo.webp" alt="Block Star Journey" class="hero-logo">
             <h1>Block Star Journey</h1>
             <p>10,000+ downloads on Google Play</p>
-            <p>Drop blocks onto an 8×8 grid, clear rows and columns, and master 100 handcrafted levels across 14 unique mechanics. Rebuild a Mars colony, climb the leaderboards, and play forever in endless mode!</p>
+            <p>Drop blocks onto an 8×8 grid, clear rows and columns, and master 100 handcrafted levels across 14 unique mechanics. Climb the leaderboards, and play forever in endless mode!</p>
 
             <div class="badge-row">
                 <span class="badge">⭐ 100 Levels</span>
                 <span class="badge">🧩 14 Mechanics</span>
-                <span class="badge">🚀 Mars Colony</span>
                 <span class="badge">🌀 Endless Mode</span>
                 <span class="badge">🌍 18 Languages</span>
             </div>
@@ -743,21 +626,6 @@
         </div>
     </section>
 
-    <!-- Screenshots -->
-    <section class="screenshots reveal" id="screenshots">
-        <h2 class="section-title">Screenshots</h2>
-        <p class="section-subtitle">A peek inside the journey.</p>
-        <div class="screenshot-scroll" role="list">
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_1.webp" alt="Block Star Journey screenshot 1" loading="lazy" width="240" height="482"></div>
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_2.webp" alt="Block Star Journey screenshot 2" loading="lazy" width="240" height="482"></div>
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_3.webp" alt="Block Star Journey screenshot 3" loading="lazy" width="240" height="482"></div>
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_4.webp" alt="Block Star Journey screenshot 4" loading="lazy" width="240" height="482"></div>
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_5.webp" alt="Block Star Journey screenshot 5" loading="lazy" width="240" height="482"></div>
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_6.webp" alt="Block Star Journey screenshot 6" loading="lazy" width="240" height="482"></div>
-            <div class="phone-frame" role="listitem"><img src="images/screenshot_7.webp" alt="Block Star Journey screenshot 7" loading="lazy" width="240" height="482"></div>
-        </div>
-    </section>
-
     <!-- Stats strip -->
     <section class="stats" aria-label="Game stats">
         <div class="stats-inner">
@@ -781,11 +649,6 @@
                 <div class="feature-icon">🌪️</div>
                 <h3>14 Unique Mechanics</h3>
                 <p>Rain, gravity flip, magnets, mirror, snake, meteor strike, and more. Every set of levels brings a wild new twist.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">🚀</div>
-                <h3>Build a Mars Colony</h3>
-                <p>Earn stars from levels to restore a sprawling space station on Mars. Repair zones, rebuild buildings, and watch your colony come to life.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">💣</div>
@@ -816,29 +679,6 @@
                 <div class="feature-icon">📶</div>
                 <h3>Offline + Cloud Sync</h3>
                 <p>No wifi needed. Progress saves automatically and syncs across devices when you sign in.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Mars Colony -->
-    <section class="worlds" id="mars">
-        <h2 class="section-title" style="margin-bottom:12px;">Building the Mars Colony</h2>
-        <p class="section-subtitle" style="margin-bottom:40px;">100 handcrafted levels across 14 unique mechanics. Every puzzle you solve helps grow the colony.</p>
-        <div class="worlds-grid">
-            <div class="world-card">
-                <div class="world-number">🚀</div>
-                <h3>One Goal</h3>
-                <p>Build out the Mars Colony, block by block. Every level is a step toward expanding your settlement on the red planet.</p>
-            </div>
-            <div class="world-card">
-                <div class="world-number">🧩</div>
-                <h3>14 Mechanics</h3>
-                <p>Rain, gravity flip, magnets, mirror, snake, meteor strike, and more. Each chapter introduces a fresh twist.</p>
-            </div>
-            <div class="world-card">
-                <div class="world-number">⭐</div>
-                <h3>100 Levels</h3>
-                <p>Handcrafted puzzles with 3-star perfection to chase. Plan ahead, chain combos, and master every mechanic.</p>
             </div>
         </div>
     </section>
@@ -898,7 +738,7 @@
         onScroll();
 
         // Mark sections for reveal
-        document.querySelectorAll('section, .feature-card, .world-card, .stat').forEach(el => {
+        document.querySelectorAll('section, .feature-card, .stat').forEach(el => {
             if (!el.classList.contains('hero')) el.classList.add('reveal');
         });
 
